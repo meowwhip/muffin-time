@@ -1,0 +1,385 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fffaf7;
+    color: #59454a;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #fffaf7;
+}
+ass
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 700;
+    color: #b77b83;
+}
+
+.brand img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #c98596;
+}
+
+/* HERO SECTION */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 85px 10%;
+    background-color: #f8e8e8;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    color: #b77b83;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.15;
+    margin: 20px 0;
+    color: #59454a;
+}
+
+.hero h1 em {
+    color: #bd8490;
+}
+
+.hero-content p {
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 450px;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 48% 48% 18px 18px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #b77b83;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #91616a;
+    transform: translateY(-3px);
+}
+
+/* ABOUT SECTION */
+
+.about {
+    text-align: center;
+    padding: 90px 15%;
+}
+
+.about h2, .menu h2, .services h2,
+.contact h2, .page-heading h1 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.about p {
+    max-width: 750px;
+    margin: 0 auto;
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* CUPCAKE MENU */
+
+.menu {
+    background-color: #f5edf5;
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.section-description {
+    font-size: 13px;
+    margin-bottom: 40px;
+}
+
+.cupcake-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    text-align: left;
+}
+
+.cupcake-card {
+    background-color: white;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cupcake-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(80, 50, 60, 0.1);
+}
+
+.cupcake-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 22px;
+}
+
+.flavor-number {
+    color: #bd8490;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.card-info h3 {
+    font-size: 23px;
+    margin: 8px 0;
+}
+
+.card-info p {
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* SERVICES */
+
+.services {
+    padding: 85px 10%;
+    text-align: center;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.service-item {
+    background-color: #f8e8e8;
+    padding: 35px 20px;
+    border-radius: 20px;
+}
+
+.service-item h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.service-item p {
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+    padding: 75px 10%;
+    background-color: #e8ddf4;
+}
+
+.contact p {
+    font-size: 13px;
+    margin: 10px;
+}
+
+/* SUBPAGES */
+
+.page-heading {
+    text-align: center;
+    padding: 65px 10%;
+    background-color: #f8e8e8;
+}
+
+.page-content {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+.page-content p {
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* VIDEO */
+
+.video-container {
+    max-width: 850px;
+    margin: 35px auto;
+    aspect-ratio: 16 / 9;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 18px;
+}
+
+/* POSTER PDF */
+
+.poster-container {
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+.poster-container iframe {
+    width: 100%;
+    height: 700px;
+    border: none;
+    border-radius: 12px;
+}
+
+
+/* POSTER IMAGE */
+
+.poster-image {
+    display: block;
+    width: 90%;
+    max-width: 650px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #59454a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 11px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 8%;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image img {
+        height: 300px;
+    }
+
+    .cupcake-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        padding: 65px 8%;
+    }
+
+    .poster-container iframe {
+        height: 550px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .cupcake-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about h2, .menu h2, .services h2,
+    .contact h2, .page-heading h1 {
+        font-size: 30px;
+    }
+
